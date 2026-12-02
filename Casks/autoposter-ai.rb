@@ -1,6 +1,6 @@
 cask "autoposter-ai" do
-  version "1.0.0"
-  sha256 "6275b65082e27ca54c60b875c90cf95d181b6963a091da4513454d3b6c40af8a"
+  version "1.0.1"
+  sha256 "f67fbd75700dab37e8bb87cfec524ff74f60230174f1c02feb7e9187482a8528"
 
   url "https://github.com/autoposterai/desktop/releases/download/v#{version}/AutoPosterAI_#{version}_universal.dmg",
       verified: "github.com/autoposterai/desktop/"
